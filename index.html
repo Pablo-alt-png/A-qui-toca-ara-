@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Qui Toca Ara?</title>
+    <link rel="stylesheet" href="./CSS/styles.css">
+   
+</head>
+
+<body>
+    <main>
+        <h1 class="tit">A QUI TOCA ARA?</h1>
+        <div class="cont">
+
+            <div class="cont1">
+                <h2 class="tit1">NOU JUGADOR</h2>
+                <input type="text" placeholder="EL TEU  NOM..."  id="jugador" class="tunombre">
+                <br>
+                <button id="afegir" onclick="inicio()" class="afegir">AFEGIR</button>
+            </div>
+
+            <div class="contderecha">
+                <h2 class="lista">LLISTA DE JUGADORS</h2>
+                <p   id="lista" class="jugadors"></p>
+            </div>
+
+            <div class="cont2">
+                <h2 class="tit2">ARA JUGA</h2>
+                <p  id="arajuga" class="arajuga"></p>
+                <button id="seguent" onclick="final()" class="seguent">SEGÜENT</button>
+            </div>
+
+        </div>
+    </main> 
+
+    <script src="JS/aquitocaara.js"></script>
+
+</body>
+</html>
